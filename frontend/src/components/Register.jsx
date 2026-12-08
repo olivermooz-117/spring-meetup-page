@@ -3,6 +3,7 @@ import { useState } from 'react'
 export default function Register() {
   const [email, setEmail] = useState('')
   const [status, setStatus] = useState('')
+  const [errorMessage, setErrorMessage] = useState('')
 
   const handleSubmit = async (e) => {
     e.preventDefault()
@@ -20,9 +21,11 @@ export default function Register() {
         setEmail('')
       } else {
         setStatus(data.message || 'error')
+        setErrorMessage(data.message || 'Something went wrong. Try again.')
       }
     } catch (err) {
       setStatus('error')
+      setErrorMessage(err.message || 'Something went wrong. Try again.')
     }
   }
 
@@ -45,7 +48,7 @@ export default function Register() {
       </form>
 
       {status === 'success' && <p className="success">🎉 You’re registered! Check your email.</p>}
-      {status === 'error' && <p className="error">Something went wrong. Try again.</p>}
+      {status === 'error' && <p className="error">{errorMessage}</p>}
 
       <style>{`
         .section.cta {

@@ -1,7 +1,6 @@
-cat > README.md << 'EOF'
 # Spring Meetup Page
 
-A clean one-page website for the Spring Meetup event.
+A clean one-page website for the Spring Meetup event, with a React frontend and an Express backend.
 
 ## Live Site
 (Once you publish it, put the Vercel or GitHub Pages link here)
@@ -10,10 +9,29 @@ A clean one-page website for the Spring Meetup event.
 - Responsive design
 - Modern green theme
 - Smooth scroll navigation
-- Ready for tickets / registration link
+- Ticket / registration form backed by an API
 
 ## How to run locally
-Just open `index.html` in your browser, or use a simple local server:
 
 ```bash
-npx serve .
+# install all dependencies
+npm install
+
+# run frontend + backend together
+npm run dev
+```
+
+The frontend runs on `http://localhost:5173` and proxies `/api` to the backend on `http://localhost:5000`.
+
+To run only one service:
+
+```bash
+npm run frontend
+npm run backend
+```
+
+To build the frontend for production:
+
+```bash
+npm run build
+```
