@@ -3,70 +3,166 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Spring Meetup 2026</title>
+  <title>Spring Meetup 2026 · Nairobi</title>
+  <meta name="description" content="A friendly community meetup for developers. Talks, workshops, and networking." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
   <header class="hero">
     <nav class="nav">
-      <div class="logo">Spring Meetup</div>
-      <a href="#register" class="btn-primary">Get Tickets</a>
+      <div class="logo">🌱 Spring Meetup</div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#speakers">Speakers</a>
+        <a href="#register" class="btn-primary">Get Tickets</a>
+      </div>
     </nav>
 
     <div class="hero-content">
-      <p class="eyebrow">Community Event · 2026</p>
+      <p class="eyebrow">Community Event · Nairobi 2026</p>
       <h1>Spring Meetup</h1>
       <p class="subtitle">
-        A friendly gathering for developers who love building with modern tools.
-        Talks, networking, and good vibes.
+        A full-day gathering for developers who love building modern web apps,
+        exploring AI tools, and meeting other builders.
       </p>
       <div class="hero-meta">
-        <span>📅 Saturday, April 18, 2026</span>
-        <span>🕒 10:00 AM – 4:00 PM</span>
+        <span>📅 Saturday, 18 April 2026</span>
+        <span>🕒 10:00 AM – 4:30 PM</span>
         <span>📍 Nairobi Innovation Hub</span>
       </div>
-      <a href="#register" class="btn-primary large">Reserve your free spot</a>
+      <div class="hero-buttons">
+        <a href="#register" class="btn-primary large">Reserve free spot</a>
+        <a href="#schedule" class="btn-secondary large">View Schedule</a>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="section">
+    <!-- About -->
+    <section class="section" id="about">
       <h2>What to expect</h2>
       <div class="grid">
         <div class="card">
+          <div class="icon">🎤</div>
           <h3>Talks</h3>
-          <p>Short, practical sessions on web development, AI tools, and shipping faster.</p>
+          <p>Short, practical sessions on Next.js, AI tooling, design systems, and shipping faster.</p>
         </div>
         <div class="card">
+          <div class="icon">🤝</div>
           <h3>Networking</h3>
-          <p>Meet other builders, share what you’re working on, and find collaborators.</p>
+          <p>Meet other developers, designers, and founders. Great for finding collaborators.</p>
         </div>
         <div class="card">
+          <div class="icon">🛠️</div>
           <h3>Workshops</h3>
-          <p>Hands-on sessions so you leave with something you can use the next day.</p>
+          <p>Hands-on sessions so you leave with something you can use the very next day.</p>
         </div>
       </div>
     </section>
 
-    <section class="section alt" id="register">
-      <h2>Join us</h2>
+    <!-- Schedule -->
+    <section class="section alt" id="schedule">
+      <h2>Schedule</h2>
+      <div class="schedule">
+        <div class="schedule-item">
+          <div class="time">10:00</div>
+          <div class="details">
+            <h3>Doors open & Coffee</h3>
+            <p>Settle in, grab a coffee, and meet other attendees.</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="time">10:30</div>
+          <div class="details">
+            <h3>Opening Keynote</h3>
+            <p>Building in public and shipping faster in 2026.</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="time">11:30</div>
+          <div class="details">
+            <h3>Workshop: Modern Frontend</h3>
+            <p>Hands-on session with React / Next.js patterns.</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="time">13:00</div>
+          <div class="details">
+            <h3>Lunch & Networking</h3>
+            <p>Food provided + open networking time.</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="time">14:30</div>
+          <div class="details">
+            <h3>AI Tools for Developers</h3>
+            <p>Practical demos of useful AI workflows.</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="time">16:00</div>
+          <div class="details">
+            <h3>Closing & After-chat</h3>
+            <p>Wrap-up, photos, and continued conversations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Speakers -->
+    <section class="section" id="speakers">
+      <h2>Speakers</h2>
+      <div class="speakers">
+        <div class="speaker-card">
+          <div class="avatar">AJ</div>
+          <h3>Alex Johnson</h3>
+          <p class="role">Senior Frontend Engineer</p>
+          <p>Talks about design systems and scalable React apps.</p>
+        </div>
+        <div class="speaker-card">
+          <div class="avatar">SW</div>
+          <h3>Sam Wanjiku</h3>
+          <p class="role">AI Engineer</p>
+          <p>Shares practical AI tools that actually help developers ship.</p>
+        </div>
+        <div class="speaker-card">
+          <div class="avatar">MK</div>
+          <h3>Morgan Kimani</h3>
+          <p class="role">Product Designer</p>
+          <p>Bridges design and engineering for better user experiences.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Register -->
+    <section class="section cta" id="register">
+      <h2>Join us in Nairobi</h2>
       <p class="centered">
-        Free entry. Limited seats.<br>
-        Click the button below to reserve your spot.
+        Free entry · Limited seats · Lunch included
       </p>
       <div class="centered">
         <a href="https://lu.ma/spring-meetup" class="btn-primary large" target="_blank" rel="noopener">
-          Get free tickets
+          Get your free ticket →
         </a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>Built with ❤️ for the community · Now on GitHub</p>
+    <div class="footer-content">
+      <div class="logo">🌱 Spring Meetup</div>
+      <p>Built for the community · Now on GitHub</p>
+      <div class="socials">
+        <a href="#">Twitter</a>
+        <a href="#">LinkedIn</a>
+        <a href="https://github.com/olivermooz-117/spring-meetup-page">GitHub</a>
+      </div>
+    </div>
   </footer>
 
   <script src="script.js"></script>
